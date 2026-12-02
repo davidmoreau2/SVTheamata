@@ -1,0 +1,12 @@
+/members                https://svtheamata.onrender.com/members                  200!
+/login                  https://svtheamata.onrender.com/login                    200!
+/register               https://svtheamata.onrender.com/register                 200!
+/logout                 https://svtheamata.onrender.com/logout                   200!
+/forgot-password        https://svtheamata.onrender.com/forgot-password          200!
+/reset-password/*       https://svtheamata.onrender.com/reset-password/:splat    200!
+/upgrade                https://svtheamata.onrender.com/upgrade                  200!
+/upgrade/*              https://svtheamata.onrender.com/upgrade/:splat           200!
+/create-checkout-session https://svtheamata.onrender.com/create-checkout-session 200!
+/posts/*                https://svtheamata.onrender.com/posts/:splat             200!
+/admin                  https://svtheamata.onrender.com/admin                    200!
+/admin/*                https://svtheamata.onrender.com/admin/:splat             200!
