@@ -547,6 +547,94 @@ textarea:focus-visible {
   background: rgba(245, 242, 236, 0.09);
 }
 
+/* ---------- Members promo (home page) ---------- */
+.members-promo {
+  width: var(--container);
+  margin: auto;
+  padding: 3.5rem 0;
+}
+
+.members-promo-card {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, rgba(232, 148, 58, 0.12), rgba(245, 242, 236, 0.04));
+  border: 1px solid rgba(232, 148, 58, 0.45);
+  border-radius: 6px;
+}
+
+.members-promo-title {
+  font-family: var(--display);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin-bottom: 1rem;
+}
+
+.members-promo-title .accent {
+  color: var(--orange);
+}
+
+.members-promo-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(245, 242, 236, 0.8);
+  max-width: 34rem;
+  margin-bottom: 1.5rem;
+}
+
+.members-promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.button-56.button-outline {
+  background: transparent;
+  color: var(--cream);
+  box-shadow: inset 0 0 0 1px var(--tan);
+}
+
+.button-56.button-outline:hover {
+  background: rgba(245, 242, 236, 0.08);
+  color: var(--cream);
+}
+
+.members-promo-perks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.members-promo-perks li {
+  position: relative;
+  padding: 0.85rem 0 0.85rem 2rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--cream);
+  border-bottom: 1px solid rgba(196, 168, 130, 0.25);
+}
+
+.members-promo-perks li:last-child {
+  border-bottom: none;
+}
+
+.members-promo-perks li::before {
+  content: '';
+  position: absolute;
+  left: 0.25rem;
+  top: 50%;
+  width: 0.5rem;
+  height: 0.9rem;
+  border: solid var(--orange);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-65%) rotate(45deg);
+}
+
 /* ---------- Footer ---------- */
 .footer {
   width: var(--container);
@@ -724,6 +812,7 @@ textarea:focus-visible {
 .navbar,
 .hero,
 .section,
+.members-promo,
 .email {
   border-bottom: var(--hairline);
 }
@@ -811,8 +900,20 @@ textarea:focus-visible {
   }
 
   .section,
-  .section-video {
+  .section-video,
+  .members-promo {
     padding: 2.5rem 0;
+  }
+
+  .members-promo-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.75rem 1.5rem;
+  }
+
+  .members-promo-actions .button-56 {
+    flex: 1 1 100%;
+    text-align: center;
   }
 
   .email {
