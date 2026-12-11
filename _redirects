@@ -1,3 +1,4 @@
+# Members area: pass these paths through to the Render app. The address bar stays on svtheamata.com.
 /members                https://svtheamata.onrender.com/members                  200!
 /members.css           https://svtheamata.onrender.com/members.css              200!
 /login                  https://svtheamata.onrender.com/login                    200!
@@ -9,6 +10,9 @@
 /upgrade/*              https://svtheamata.onrender.com/upgrade/:splat           200!
 /create-checkout-session https://svtheamata.onrender.com/create-checkout-session 200!
 /billing-portal         https://svtheamata.onrender.com/billing-portal           200!
+/account                https://svtheamata.onrender.com/account                  200!
+/account/*              https://svtheamata.onrender.com/account/:splat           200!
 /posts/*                https://svtheamata.onrender.com/posts/:splat             200!
 /admin                  https://svtheamata.onrender.com/admin                    200!
 /admin/*                https://svtheamata.onrender.com/admin/:splat             200!
+ 
