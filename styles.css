@@ -822,6 +822,33 @@ textarea:focus-visible {
   border-bottom: var(--hairline);
 }
 
+
+ 
+/* ---------- Services page ---------- */
+.svc-wrap { width: var(--container); margin: 0 auto; }
+.svc-hero { padding: 72px 0 40px; }
+.svc-hero p.lead { max-width: 640px; color: var(--tan); font-size: 1.1rem; line-height: 1.6; margin: 18px 0 28px; }
+.svc-section { padding: 48px 0; border-top: var(--hairline); }
+.svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 28px; }
+.svc-card { border: var(--hairline); background: var(--navy-soft); padding: 28px; }
+.svc-card h3 { font-family: var(--display); font-size: 1.6rem; text-transform: uppercase; letter-spacing: 0.02em; margin: 0 0 6px; color: var(--cream); }
+.svc-price { font-family: var(--display); font-size: 2.4rem; color: var(--orange); margin: 4px 0 14px; }
+.svc-price small { font-size: 1rem; color: var(--muted); font-family: var(--body); }
+.svc-card ul { list-style: none; padding: 0; margin: 0; }
+.svc-card li { padding: 7px 0 7px 22px; position: relative; color: var(--cream); line-height: 1.45; }
+.svc-card li::before { content: "\2713"; position: absolute; left: 0; color: var(--orange); }
+.svc-card p { color: var(--muted); line-height: 1.6; }
+.svc-steps { counter-reset: step; list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.svc-steps li { counter-increment: step; border-top: 2px solid var(--orange); padding-top: 14px; color: var(--muted); line-height: 1.6; }
+.svc-steps li strong { display: block; font-family: var(--display); font-size: 1.4rem; text-transform: uppercase; color: var(--cream); margin-bottom: 4px; }
+.svc-steps li strong::before { content: "0" counter(step) " \2014  "; color: var(--orange); }
+.svc-cta { text-align: center; padding: 64px 0; border-top: var(--hairline); }
+.svc-cta p { color: var(--muted); max-width: 560px; margin: 14px auto 26px; line-height: 1.6; }
+.svc-note { color: var(--muted); font-size: 0.95rem; line-height: 1.6; max-width: 680px; }
+.svc-note-spaced { margin-top: 24px; }
+.svc-link { color: var(--orange); }
+ 
+
 /* ---------- Tablet ---------- */
 @media screen and (max-width: 1024px) {
   .hero {
